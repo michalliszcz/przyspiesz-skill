@@ -1,0 +1,4 @@
+interface:
+  display_name: "Przyspiesz"
+  short_description: "Przyspiesz proces i spróbuj obalić własny wynik"
+  default_prompt: "Użyj $przyspiesz, aby znaleźć i usunąć największe opóźnienie w moim procesie. Sprawdź wynik na trudniejszym przypadku."

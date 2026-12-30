@@ -11,6 +11,23 @@ A przy 44 startach DaVinci Resolve wyszło, że sam program z bazą w chmurze ma
 6,8 sekundy, więc zamiast dalej szlifować milisekundy, schowałem start w tle w czasie czytania
 notatek.
 
+## Chcesz najpierw sprawdzić bez instalacji? (Solo prompt)
+
+Jeśli chcesz przetestować metodę od razu w dowolnym czacie (ChatGPT, Claude, Gemini) bez
+pobierania czegokolwiek, skopiuj ten prompt i wklej do nowej rozmowy:
+
+```text
+Pomóż mi przyspieszyć mój proces. Nie proponuj od razu kosmetycznych poprawek. Prowadź mnie krok po kroku, zadając po jednym prostym pytaniu na etap, bez technicznego żargonu:
+
+1. Ustal jedno powtarzalne zadanie, na które realnie czekam, ile dokładnie trwa od startu do gotowego wyniku i jedną rzecz, której nie wolno zepsuć. Zapisz to jednym zdaniem: „Od ... do ..., czekam ..., wynik musi zachować ...”.
+2. Rozbij czekanie na 3-5 prostych klocków od najdłuższego do najkrótszego i wskaż ten jeden, który zjada najwięcej czasu.
+3. Zanim zaczniesz łatać stary krok, sprawdź 3 zupełnie inne drogi: ominięcie etapu, zrobienie go w tle równolegle oraz skrócenie drogi do danych. Dla każdej napisz, ile czasu odzyskam i kiedy tę drogę odrzucimy.
+4. Po wyborze najlepszej drogi pomóż mi ją przetestować, a potem spróbuj obalić własny wynik: czy naprawdę czekam krócej, czy nic się nie zepsuło po cichu, kto zapłacił za szybkość (koszt, pamięć, dodatkowe kliknięcia) i co teraz jest najwolniejsze.
+5. Na koniec zamknij to w prostym schemacie do powtarzania, z liczbami przed i po oraz sposobem powrotu do starej wersji.
+
+Zacznij od pierwszego pytania.
+```
+
 ## Jak zainstalować bez znajomości terminala
 
 Nie musisz wpisywać komend z ręki. Otwórz aplikację, w której pracujesz z asystentem
